@@ -1,0 +1,37 @@
+{
+  "name": "dklang",
+  "version": "1.0.0",
+  "description": "DkLang: The official lightweight programming language for creators by Dean Khalid.",
+  "main": "transpiler.mjs",
+  "type": "module",
+  "bin": {
+    "dklang": "./dk.mjs",
+    "dkscript": "./dk.mjs"
+  },
+  "files": [
+    "dk.mjs",
+    "transpiler.mjs",
+    "README.md",
+    "package.json"
+  ],
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dean-khalid/dkscript.git"
+  },
+  "keywords": [
+    "dklang",
+    "dkscript",
+    "language",
+    "transpiler",
+    "node",
+    "dean khalid"
+  ],
+  "author": "Dean Khalid",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

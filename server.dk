@@ -1,0 +1,60 @@
+// DKScript Backend Server 🚀
+// A simplified backend code using DKScript syntax
+
+grab express from 'express';
+
+// Defining a logic class using 'blueprint'
+blueprint UserStore {
+    init() {
+        self.users = ["Dean", "Ayu", "Budi"];
+    }
+
+    action getUsers() {
+        deliver self.users;
+    }
+
+    action addUser(name) {
+        attempt {
+            check (name && kindof name == "string") {
+                self.users.push(name);
+                deliver correct;
+            } otherwise {
+                raise "Invalid name!";
+            }
+        } handle (err) {
+            shout("Error adding user: " + err);
+            deliver wrong;
+        }
+    }
+}
+
+// Initializing the server
+fixed app = express();
+fixed port = 3000;
+fixed store = create UserStore();
+
+// Routes
+app.get('/', (req, res) => {
+    res.send('<h1>Welcome to DKScript Backend!</h1><p>Running on Node.js with DKScript syntax.</p>');
+});
+
+app.get('/users', (req, res) => {
+    res.json(store.getUsers());
+});
+
+app.get('/add/:name', (req, res) => {
+    fixed name = req.params.name;
+    fixed success = store.addUser(name);
+    
+    check (success) {
+        res.send("User " + name + " added successfully!");
+    } otherwise {
+        res.status(400).send("Failed to add user.");
+    }
+});
+
+// Starting the server
+app.listen(port, () => {
+    shout("Server is running on http://localhost:" + port);
+    shout("Try visiting /users or /add/YourName");
+});
