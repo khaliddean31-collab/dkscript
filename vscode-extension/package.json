@@ -23,7 +23,8 @@
     ],
     "repository": {
         "type": "git",
-        "url": "https://github.com/khaliddean31-collab/DkScript-Extension.git"
+        "url": "https://github.com/khaliddean31-collab/dkscript.git",
+        "directory": "vscode-extension"
     },
 
     "homepage": "https://github.com/khaliddean31-collab/DkScript-Extension#readme",
