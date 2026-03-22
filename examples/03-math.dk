@@ -1,0 +1,11 @@
+// 03-math.dk
+// Operasi matematika di DkLang 🔢
+
+draft a = 10;
+draft b = 5;
+
+show("Penjumlahan: " + (a + b));
+show("Pengurangan: " + (a - b));
+show("Perkalian: " + (a * b));
+show("Pembagian: " + (a / b));
+show("Modulus: " + (a % b));

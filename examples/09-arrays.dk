@@ -1,0 +1,16 @@
+// 09-arrays.dk
+// Manipulasi list/array 📋
+
+draft list_angka = [1, 2, 3, 4, 5];
+
+// Tambah data
+list_angka.push(6);
+
+show("Angka terakhir: " + list_angka[list_angka.length - 1]);
+
+// Map data
+draft kali_dua = list_angka.map(n => n * 2);
+
+thru (draft x inside kali_dua) {
+    show("Kali Dua: " + x);
+}

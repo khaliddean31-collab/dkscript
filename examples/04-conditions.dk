@@ -1,0 +1,23 @@
+// 04-conditions.dk
+// Mengontrol alur logika dengan DkLang 🚦
+
+draft nilai = 85;
+
+// 'when' atau 'check' untuk 'if'
+when (nilai >= 90) {
+    show("Grade: A+");
+} 
+maybe (nilai >= 80) { // 'maybe' juga 'if' (else if)
+    show("Grade: A");
+}
+other { // 'other' untuk 'else'
+    show("Grade: B atau C");
+}
+
+// Gaya santai:
+draft lapar = yeah;
+check (lapar) {
+    show("Ayo makan!");
+} nope {
+    show("Lanjut coding!");
+}

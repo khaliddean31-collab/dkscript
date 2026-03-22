@@ -1,0 +1,16 @@
+// 02-variables.dk
+// Belajar berbagai cara mendeklarasikan data 📦
+
+// 'draft' atau 'store' sama dengan 'let' (dapat diubah)
+draft nama = "Dean";
+store umur = 24;
+
+// 'solid' atau 'lock' sama dengan 'const' (tidak dapat diubah)
+solid bahasa = "DkLang";
+lock versi = "1.0.0";
+
+nama = "Dean Khalid"; // Boleh
+
+show("Nama: " + nama);
+show("Umur: " + umur);
+show("Bahasa: " + bahasa + " v" + versi);

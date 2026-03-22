@@ -1,0 +1,6 @@
+// 01-hello.dk
+// Program pertama Anda di DkLang! 👋
+
+show("Halo Dunia! Selamat datang di DkLang.");
+talk("Diciptakan oleh Dean Khalid.");
+shout("SEMANGAT CODING! 🚀");

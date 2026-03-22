@@ -1,0 +1,24 @@
+// 08-async.dk
+// Operasi asinkron (Async/Await) ⏳
+
+// 'quick' atau 'background' untuk async
+quick flow ambilData() {
+    show("Sedang mengambil data...");
+    
+    // Simulasi delay
+    pause make Promise(r => setTimeout(r, 2000));
+    
+    emit "Data berhasil diterima! ✅";
+}
+
+task main() {
+    show("Program dimulai.");
+    
+    // 'pause' atau 'wait' untuk await
+    draft hasil = wait ambilData();
+    show(hasil);
+    
+    show("Program selesai.");
+}
+
+main();

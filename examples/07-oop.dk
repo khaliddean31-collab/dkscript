@@ -1,0 +1,25 @@
+// 07-oop.dk
+// Pemrograman Berorientasi Objek dengan Gaya DkLang 🏗️
+
+// 'mold' mendefinisikan class
+mold Robot {
+    // 'start' adalah constructor
+    start(nama, versi) {
+        self.nama = nama;
+        self.versi = versi;
+    }
+
+    // 'step' mendefinisikan method (kosong di transpiler)
+    step perkenalan() {
+        show("Saya adalah " + self.nama + " v" + self.versi);
+    }
+
+    step aktifkan() {
+        show("Sistem " + self.nama + " sedang berjalan...");
+    }
+}
+
+// 'make' untuk instansiasi baru (new)
+solid r1 = make Robot("DK-Bot", "2.0");
+r1.perkenalan();
+r1.aktifkan();

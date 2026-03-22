@@ -1,0 +1,20 @@
+// 05-loops.dk
+// Perulangan yang menyenangkan 🔄
+
+show("--- Perulangan thru (for) ---");
+thru (draft i = 1; i <= 5; i++) {
+    show("Angka ke-" + i);
+}
+
+show("--- Perulangan stay (while) ---");
+draft hitung = 1;
+stay (hitung <= 3) {
+    show("Stay: " + hitung);
+    hitung++;
+}
+
+show("--- Perulangan inside (for-of) ---");
+draft buah = ["Apel", "Jeruk", "Mangga"];
+thru (draft b inside buah) {
+    show("Buah: " + b);
+}

@@ -28,6 +28,27 @@ async function main() {
 ╚══════════════════════════════════════════════╝
     `);
 
+    if (args.includes('--version') || args.includes('-v')) {
+        const packageJson = JSON.parse(fs.readFileSync(path.join(__dirname, 'package.json'), 'utf-8'));
+        console.log(`DkLang Version: ${packageJson.version}`);
+        process.exit(0);
+    }
+
+    if (args.includes('--help') || args.includes('-h')) {
+        console.log(`
+DkScript Engine - Created by Dean Khalid
+Official documentation: https://github.com/khaliddean31-collab/dkscript
+
+Usage: 
+  dklang <file>          - Jalankan kode DkScript
+  dklang run <file>      - Menjalankan kode DkScript
+  dklang build <file>    - Mengubah ke file .js
+  dklang --version       - Tampilkan versi
+  dklang --help          - Tampilkan bantuan ini
+`);
+        process.exit(0);
+    }
+
     if (args[0] === 'run' || args[0] === 'build') {
         command = args[0];
         input = args[1];
@@ -39,9 +60,9 @@ async function main() {
         console.log(`
 DkScript Engine - Created by Dean Khalid
 Usage: 
-  dkscript <file>        - Jalankan kode DkScript
-  dkscript run <file>    - Menjalankan kode DkScript
-  dkscript build <file>  - Mengubah ke file .js
+  dklang <file>          - Jalankan kode DkScript (contoh: dklang index)
+  dklang build <file>    - Kompilasi ke JavaScript
+  dklang --help          - Bantuan lengkap
 `);
         process.exit(1);
     }

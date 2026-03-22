@@ -1,0 +1,18 @@
+// 06-functions.dk
+// Sub-program yang dapat dipanggil kembali 🛠️
+
+// 'flow' mendefinisikan fungsi
+flow sapa(nama) {
+    emit "Halo, " + nama + "! Senang bertemu Anda.";
+}
+
+// 'task' atau 'action' juga bisa digunakan
+task tambah(x, y) {
+    deliver x + y;
+}
+
+draft pesan = sapa("Kreator");
+show(pesan);
+
+draft hasil = tambah(10, 20);
+show("Hasil 10 + 20 = " + hasil);

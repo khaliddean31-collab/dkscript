@@ -21,10 +21,20 @@ DkLang bukan sekadar *wrapper* — ini adalah cara baru untuk berinteraksi denga
 
 ## 🚀 Instalasi
 
-Instal DkLang secara global menggunakan npm:
+### 1. Instalasi Global (via npm) - **Rekomendasi**
+Instal DkLang secara global menggunakan npm agar bisa dijalankan dari mana saja:
 
 ```bash
 npm install -g dklang
+```
+
+### 2. Instalasi Lokal (via Git Clone)
+Jika Anda ingin ikut berkontribusi atau sekadar mencoba tanpa instalasi global:
+
+```bash
+git clone https://github.com/khaliddean31-collab/dkscript.git
+cd dkscript
+npm install
 ```
 
 Pastikan Anda memiliki **Node.js (versi >= 16.0.0)** terpasang di sistem Anda.
@@ -46,10 +56,22 @@ show("Halo " + nama + ", Anda menggunakan versi " + versi);
 ```
 
 Jalankan dengan perintah:
+- Jika diinstal secara global: `dklang halo`
+- Jika via `git clone`: `node dk.mjs halo`
 
-```bash
-dklang halo
-```
+---
+
+## 📚 Contoh Kode (Examples)
+
+Tersedia berbagai contoh kode di folder `/examples` untuk membantu Anda belajar:
+
+1. `01-hello.dk` - Dasar output
+2. `02-variables.dk` - Variabel & data
+3. `07-oop.dk` - Pemrograman berorientasi objek
+4. ...dan banyak lagi!
+
+Silakan baca [PANDUAN EXAMPLES](examples/README.md) untuk detail lengkap.
+
 
 ---
 

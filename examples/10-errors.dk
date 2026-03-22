@@ -1,0 +1,16 @@
+// 10-errors.dk
+// Cara menangani error agar program tidak crash 🛡️
+
+// 'test' atau 'attempt' adalah try
+test {
+    show("Mencoba membagi angka dengan nol...");
+    fire Error("Ups! Terjadi kesalahan manual."); // 'fire' adalah throw
+} 
+// 'trap' atau 'handle' adalah catch
+trap (err) {
+    show("Tertangkap!: " + err.message);
+} 
+// 'lastly' adalah finally
+lastly {
+    show("Pembersihan sistem selesai.");
+}
