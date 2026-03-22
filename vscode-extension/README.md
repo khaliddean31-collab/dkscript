@@ -1,7 +1,7 @@
-# <img src="./images/icon.png" width="40" height="40"> DkScript Pro ✨
+# <img src="./images/icon.png" width="40" height="40"> DkScript
 > Created by: **Dean Khalid**
 
-**DkScript Pro** is the official VS Code extension for the DkScript programming language. It provides a complete development environment for building beautiful, readable, and highly efficient applications with the unique DkScript syntax.
+**DkScript** is the official VS Code extension for the DkScript programming language. It provides a complete development environment for building beautiful, readable, and highly efficient applications with the unique DkScript syntax.
 
 ---
 
@@ -73,11 +73,3 @@ This language and its official extension were conceptualized and created by **De
 For support or feature requests, please reach out to the project maintainer.
 
 **Happy Coding with DkScript!** 🚀✨
-# DkScript
-# DkScript
-# DkScript
-# DkScript
-# DkScript-Extension
-# DkScript-Extension
-# DkScript-Extension
-# DkScript-Extension
